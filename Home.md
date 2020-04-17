@@ -6,5 +6,6 @@
 
 ## Troubleshooting
 
-- Debugging Simulation Failures
-
+- [Simulation Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/Simulation-Troubleshooting)
+- [Eagle Workflow Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/Eagle-Workflow-Troubleshooting)
+- [AWS Workflow Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/AWS-Workflow-Troubleshooting)
