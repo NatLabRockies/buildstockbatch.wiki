@@ -60,9 +60,9 @@ Once the results are fully uploaded to AWS, you still need to create the Glue/At
    - Choose existing IAM role: AWSGlueServiceRole-default
 10. Schedule: Run on demand
 11. Crawler output:
-   - Database: Select the database you want
-   - Prefix: Choose your prefix i.e. `myanalysis_`
-   - Leave other options alone.
+    - Database: Select the database you want
+    - Prefix: Choose your prefix i.e. `myanalysis_`
+    - Leave other options alone.
 12. Review and Finish.
 13. At the top of the list of crawlers there will be a banner asking if you want to run the crawler you just created. Select "yes". 
 14. Wait for the crawler to complete.
