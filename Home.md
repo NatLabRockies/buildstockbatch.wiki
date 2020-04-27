@@ -1,5 +1,7 @@
 # BuildStockBatch Wiki
 
+Check this [https://github.com/NREL/buildstockbatch/wiki/Getting-Started](getting started) to have a quick overview for starting with buildstockbatch.
+
 ## Documentation
 
  - [User Documentation](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/)
