@@ -1,4 +1,4 @@
-# So, you learned that buildstockbatch can be used to run ResStock simulations, but you have no idea where to start and what are all the things required for that. Great news, this page is written just for you!
+So, you learned that buildstockbatch can be used to run ResStock simulations, but you have no idea where to start and what are all the things required for that. Great news, this page is written just for you!
 
 First of all, lets familiarize with some terminologies.
 * EnergyPlus: This is the core building energy simulation engine. 
