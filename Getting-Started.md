@@ -11,7 +11,7 @@ In order to run ResStock simulations using buildstockbatch, you would need the [
 
 
 ## Installing Buildstockbatch
-After you have cloned both of the repositories, you can follow the [documentation](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/installation.html) guide here to continue with installing buildstockbatch on various platform.  
+After you have cloned both of the repositories, you can follow the documentation [here](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/installation.html) to continue with installing buildstockbatch on various platform.  
 
 ## Project definition file
 Buildstockbatch requires that a project definition file be supplied for running the simulation. An example yaml file is available [here](https://github.com/NREL/OpenStudio-BuildStock/blob/master/project_multifamily_beta/multifamily_beta.yml). The details on how to modify the yaml file, and what different sections mean is available in the documentation [here](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/project_defn.html). 
