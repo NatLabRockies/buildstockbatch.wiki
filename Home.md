@@ -1,6 +1,6 @@
 # BuildStockBatch Wiki
 
-Check this [https://github.com/NREL/buildstockbatch/wiki/Getting-Started](getting started) to have a quick overview for starting with buildstockbatch.
+Check this [getting started](https://github.com/NREL/buildstockbatch/wiki/Getting-Started) to have a quick overview for starting with buildstockbatch.
 
 ## Documentation
 
