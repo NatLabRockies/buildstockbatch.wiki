@@ -19,6 +19,6 @@ Buildstockbatch requires that a project definition file be supplied for running 
 ## Running the simulation
 Now that the project definition file is ready, the simulation can be run. The details for how to run the simulation on various platform is explained in the documentation [here](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/run_sims.html).
 
-##Accessing the simulation Result
+## Accessing the simulation Result
 If you had used [AWS configuration](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/run_sims.html) in the project definition file, after the simulation is completed, the results will be available in Athena. TODO: Add how to query the data in Athena using smart_query or typing query in the console. 
 TODO: Add how to navigate the output data folder structure in various platforms.
