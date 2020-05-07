@@ -10,4 +10,10 @@
 
 `walltime = math.ceil(n_sims_per_job / 36) * minutes_per_sim`
 
+walltime = math.ceil((n_datapoints) / (n_jobs` * 36)) * minutes_per_sim`
+
+
+Largest n_datapoint that gurantees not exceeding the walltime:
+`n_datapoints =  floor(walltime / minutes_per_sim) * (n_jobs * 36) / number_of_upgrades `
+
 MF homes take **much** longer than SF homes. 2 minutes_per_sim is appropriate for SF, 30 minutes_per_sim is appropriate for MF
