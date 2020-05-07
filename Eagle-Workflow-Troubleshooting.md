@@ -10,7 +10,7 @@
 
 `walltime = math.ceil(n_sims_per_job / 36) * minutes_per_sim`
 
-walltime = math.ceil((n_datapoints) / (n_jobs` * 36)) * minutes_per_sim`
+`walltime = math.ceil((n_datapoints) / (n_jobs` * 36)) * minutes_per_sim`
 
 
 Largest n_datapoint that gurantees not exceeding the walltime:
