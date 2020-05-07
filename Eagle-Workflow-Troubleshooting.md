@@ -6,7 +6,7 @@
 
 `n_sims_per_job  = (n_datapoints * number_of_upgrades) / n_jobs`
 
-`n_datapoints` is number of buildings left after downselect if resample is not true`
+`n_datapoints` is number of buildings left after downselect
 
 `walltime = math.ceil(n_sims_per_job / 36) * minutes_per_sim`
 
