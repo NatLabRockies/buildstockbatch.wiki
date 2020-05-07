@@ -11,5 +11,5 @@ Check this [getting started](https://github.com/NREL/buildstockbatch/wiki/Gettin
 - [Simulation Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/Simulation-Troubleshooting)
 - [Eagle Workflow Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/Eagle-Workflow-Troubleshooting)
 - [AWS Workflow Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/AWS-Workflow-Troubleshooting)
-- [Local Workflow Troubldshooting](https://github.com/NREL/buildstockbatch/wiki/Local-Workflow-Troubleshooting)
+- [Local Workflow Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/Local-Workflow-Troubleshooting)
 - [Postprocessing Troubleshooting](https://github.com/NREL/buildstockbatch/wiki/Postprocessing-Troubleshooting)
