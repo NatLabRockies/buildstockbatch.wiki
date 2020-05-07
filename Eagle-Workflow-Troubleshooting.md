@@ -5,6 +5,7 @@
 *Wall Time* under 4:00 keeps you in **short** nodes, which might get you scheduled sooner (depends upon how busy eagle short nodes are versus the regular nodes) and be done quicker.
 
 `n_sims_per_job  = (n_datapoints * number_of_upgrades) / n_jobs`
+
 `n_datapoints` is number of buildings left after downselect if resample is not true`
 
 `walltime = math.ceil(n_sims_per_job / 36) * minutes_per_sim`
