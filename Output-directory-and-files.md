@@ -1,4 +1,4 @@
-The eagle output directory structure, what various files mean.
+Quick summary of the eagle output directory structure and the output files.
 
 ## output_directory
 Whatever folder is specified in output_directory in the yml file
