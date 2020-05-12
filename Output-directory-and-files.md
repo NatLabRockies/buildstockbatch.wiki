@@ -10,7 +10,7 @@ Whatever folder is specified in output_directory in the yml file
 * sampling.out  <--- console/log output of sampling
 * weather  <--- weather files
 * housing_characteristics <--- the housing characteristics tsv files and sampled buildstock_csv files are here
-* [results](https://github.com/NREL/buildstockbatch/wiki/Output-directory-and-files/_edit#output_directoryresults)  <--- simulation and postprocessing output folder
+* [results](https://github.com/NREL/buildstockbatch/wiki/Output-directory-and-files/#output_directoryresults)  <--- simulation and postprocessing output folder
 
 ### output_directory/results
 * parquet  <--- postprocessed and combined timeseries parquet files
