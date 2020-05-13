@@ -25,4 +25,4 @@ No run is allowed to take more than 240 hours Wall Time. Visit the [HPC website]
 
 #### Largest `n_jobs` to not exceed a given WallTime:
 
-`n_jobs = math.ceil((n_datapoints * n_upgrades * minutes_per_sim) / (walltime(hours) * minutes_per_hour * cores_per_node))`
+`n_jobs = math.floor((n_datapoints * n_upgrades * minutes_per_sim) / (walltime(hours) * minutes_per_hour * cores_per_node))`
