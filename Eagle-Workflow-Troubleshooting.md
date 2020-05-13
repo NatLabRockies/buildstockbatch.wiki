@@ -4,9 +4,9 @@
 
 #### Wall Time thresholds:
 
-- < 4 hours: **Short** nodes, which might get you scheduled sooner (depends upon how busy eagle short nodes are versus the regular nodes) and be done quicker.
-- < 48 hours: **Standard** nodes
-- < 240 hours: **Long** nodes.
+- <= 4 hours: **Short** nodes, which might get you scheduled sooner (depends upon how busy eagle short nodes are versus the regular nodes) and be done quicker.
+- <= 48 hours: **Standard** nodes
+- <= 240 hours: **Long** nodes.
 
 No run is allowed to take more than 240 hours Wall Time. Visit the [HPC website](https://www.nrel.gov/hpc/eagle-job-partitions-scheduling.html) for canonical info, such as _max nodes/user_.
 
