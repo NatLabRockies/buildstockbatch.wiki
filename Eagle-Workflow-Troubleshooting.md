@@ -17,7 +17,7 @@ No run is allowed to take more than 240 hours Wall Time. Visit the [HPC website]
 
 #### Calculating AU usage:
 
-AUs = 3 * ((n_datapoints * n_upgrades * minutes_per_sim) / (cores_per_node * minutes_per_hour) + sampling.time +  (postprocessing.time * (postprocessing.n_workers + 1) / minutes_per_hour))
+AUs = 3 * ((n_datapoints * n_upgrades * minutes_per_sim) / cores_per_node + sampling.time + postprocessing.time * (postprocessing.n_workers + 1)) / minutes_per_hour
 
 #### Calculating WallTime:
 
