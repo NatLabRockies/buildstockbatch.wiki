@@ -4,7 +4,7 @@ Check this [getting started](https://github.com/NREL/buildstockbatch/wiki/Gettin
 
 ## Documentation
 
- - [User Documentation](http://buildstock-batch.s3-website-us-west-2.amazonaws.com/)
+ - [User Documentation](https://nrel.github.io/buildstockbatch/
  - [Change Log & Migration HowTo](https://github.com/NREL/buildstockbatch/wiki/Writing-Change-Logs-and-Migration-Guides)
 
 ## Troubleshooting
