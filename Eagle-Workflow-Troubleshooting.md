@@ -16,8 +16,16 @@ No run is allowed to take more than 240 hours Wall Time. Visit the [HPC website]
 - MF homes take **much** longer than SF homes. 2 minutes_per_sim is appropriate for SF, 30 minutes_per_sim is appropriate for MF
 
 #### Calculating AU usage:
-
+A
+An upper limit is:
 AUs = 3 * ((n_datapoints * n_upgrades * minutes_per_sim) / cores_per_node + sampling.time + postprocessing.time * (postprocessing.n_workers + 1)) / minutes_per_hour
+
+To get more accurate estimates, try the following:
+* Look at run results from similar, successful runs. The job.out, sampling.out, and postprocessing.out files will have elapsed time in the last few lines (in minutes). 
+* job.out files are split fairly evenly, so looking at 1-2 and scaling up, then adding sampling and postproccessing should work fine
+* `grep -E "^real\s+[0-9]+m" job.out-*` in the directory with the output files will return the elapsed time from all job files
+* For a different sized run of similar complexity, scale results by the total number of simulations.  
+* 1 AU = 3*(total elapsed time in hours)
 
 #### Calculating WallTime:
 
