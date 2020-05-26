@@ -26,5 +26,5 @@ Inside whatever folder is specified in output_directory in the yml file, the fol
 
 #### output_directory/results/simulation_output
 * results_job##.json.gz   <--- merged results.json simulation output files for all simulation that ran in job ##
-* simulations_job##.tar.gz  <--- collections of all the raw simulation output results (including data_point.zip) for all buildings that were part of job ##
+* simulations_job##.tar.gz  <--- collections of all the raw simulation output results (including the data_point.zip and singularity_output.log) for all buildings that were part of job ##
 * timeseries   <--- folder containing the timeseries output for all buildings simulation, in parquet format
