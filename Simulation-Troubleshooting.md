@@ -34,3 +34,10 @@ The best first file to look at is the OpenStudio output. It has the following na
 (Yes, we should probably change that so they all output a file with the same name.)
 
 Search for the word "error" (case insensitive) in that file to get some guidance about what went wrong. 
+
+### Printing all the errors across all buildings in a batch run
+
+Use the following command to print all the errors inside a particular simulations_jobXX.tar.gz.
+
+`tar xzf simulations_jobXX.tar.gz ./*/*/singularity_output.log --to-command 'grep --label=$TAR_FILENAME -oPH "failed with Measure \w+ reported an error with .*?]"; true'`
+
