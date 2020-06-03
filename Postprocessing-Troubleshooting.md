@@ -28,8 +28,10 @@ source activate /shared-projects/buildstock/envs/awscli/
 From there you can upload the results using [aws s3 sync](https://docs.aws.amazon.com/cli/latest/reference/s3/sync.html). It'll be something like:
 
 ```bash
-aws s3 sync /projects/path/to/your_output_directory/results/parquet/ s3://bucket/upload/prefix/
+aws s3 sync /projects/path/to/your_output_directory/results/parquet/ s3://{bucket}/{prefix}/
 ```
+
+where bucket is the name of your s3 bucket, and prefix is the folder path you want to upload to.
 
 It's good to try first with the `--dryrun` flag to make sure the correct files will land in the correct place. It will also verify your AWS credentials are available and active.
 
