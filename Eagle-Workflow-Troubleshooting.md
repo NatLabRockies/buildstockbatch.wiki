@@ -37,4 +37,4 @@ To get more accurate estimates, try the following:
 
 #### Largest `n_jobs` to not exceed a given WallTime:
 
-`n_jobs = math.floor((n_datapoints * (n_upgrades + 1) * minutes_per_sim) / (walltime(hours) * minutes_per_hour * cores_per_node))`
+`n_jobs = math.floor((n_datapoints * n_upgrades * minutes_per_sim) / (walltime(hours) * minutes_per_hour * cores_per_node))`
