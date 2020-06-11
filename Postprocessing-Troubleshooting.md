@@ -70,4 +70,6 @@ Once the results are fully uploaded to AWS, you still need to create the Glue/At
 14. Wait for the crawler to complete.
 15. Delete the crawler.
 
+### Common Errors
 
+If you are getting an error in postprocessing that is like `TypeError: not a path-like object`, do a pull from buildstockbatch/master and recreate your environment. That should clear up the issue. If you’re using the `buildstock-0.18` environment on Eagle you should be okay.
