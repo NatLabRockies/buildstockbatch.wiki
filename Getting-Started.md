@@ -20,5 +20,7 @@ Buildstockbatch requires that a project definition file be supplied for running 
 Now that the project definition file is ready, the simulation can be run. The details for how to run the simulation on various platform is explained in the documentation [here](https://nrel.github.io/buildstockbatch/run_sims.html).
 
 ## Accessing the simulation results
-If you have used [AWS configuration](https://nrel.github.io/buildstockbatch/run_sims.html) in the project definition file, after the simulation is completed, the results will be available in Athena. TODO: Add how to query the data in Athena using smart_query or typing query in the console. 
-TODO: Add how to navigate the output data folder structure in various platforms.
+If you have used [AWS configuration](https://nrel.github.io/buildstockbatch/run_sims.html) in the project definition file, after the simulation is completed, the results will be available in Athena.
+
+* TODO: Add how to query the data in Athena using smart_query or typing query in the console. 
+* TODO: Add how to navigate the output data folder structure in various platforms.
