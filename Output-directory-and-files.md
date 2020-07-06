@@ -1,10 +1,10 @@
 Quick summary of the eagle output directory structure and the output files.
 
 ## output_directory
-Inside whatever folder is specified in output_directory in the yml file, the following folder and files exist.
+Inside whatever folder is specified in output_directory in the yml file, the following folders and files exist.
 * dask_scheduler_##.josn <---- dask details
 * dask_scheduler_##.out <--- dask details
-* job##.josn  <--- which simulation belong to which job
+* job##.json  <--- which simulations belong to which job
 * job.out-##  <--- console/log output of buildstockbatch when running simulations contained in job ##
 * postprocessing.out  <-- console/log output of postprocessing
 * sampling.out  <--- console/log output of sampling
