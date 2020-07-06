@@ -17,7 +17,7 @@ After you have cloned both of the repositories, you can follow the documentation
 Buildstockbatch requires that a project definition file be supplied for running the simulation. An example yaml project definition file is available [here](https://github.com/NREL/OpenStudio-BuildStock/blob/master/project_multifamily_beta/multifamily_beta.yml). The details on how to modify the yaml project definition file, and what different sections mean, are available in the documentation [here](https://nrel.github.io/buildstockbatch/project_defn.html). Specific help for running this file on Eagle is in [this wiki](https://github.com/NREL/buildstockbatch/wiki/Eagle-Workflow-Troubleshooting).
 
 ## Running the simulation
-Now that the project definition file is ready, the simulation can be run. The details for how to run the simulation on various platform is explained in the documentation [here](https://nrel.github.io/buildstockbatch/run_sims.html).
+Now that the project definition file is ready, the simulation can be run. The details for how to run the simulation on various platforms is explained in the documentation [here](https://nrel.github.io/buildstockbatch/run_sims.html).
 
 ## Accessing the simulation results
 If you have used [AWS configuration](https://nrel.github.io/buildstockbatch/run_sims.html) in the project definition file, after the simulation is completed, the results will be available in Athena.
