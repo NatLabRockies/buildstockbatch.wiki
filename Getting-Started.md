@@ -11,16 +11,16 @@ In order to run ResStock simulations using buildstockbatch, you would need the c
 
 
 ## Installing Buildstockbatch
-After you have cloned both of the repositories, you can follow the documentation [here](https://nrel.github.io/buildstockbatch/installation.html) to continue with installing buildstockbatch on various platform.  
+After you have cloned both of the repositories, you can follow the documentation [here](https://nrel.github.io/buildstockbatch/installation.html) to continue with installing buildstockbatch on various platform. See [here](https://youtu.be/VXEZvK3Ygks) for a video tutorial of the installation process.  
 
 ## Project definition file
 Buildstockbatch requires that a project definition file be supplied for running the simulation. An example yaml project definition file is available [here](https://github.com/NREL/OpenStudio-BuildStock/blob/master/project_multifamily_beta/multifamily_beta.yml). The details on how to modify the yaml project definition file, and what different sections mean, are available in the documentation [here](https://nrel.github.io/buildstockbatch/project_defn.html). Specific help is available for running this file on [Eagle](https://github.com/NREL/buildstockbatch/wiki/Eagle-Workflow-Troubleshooting), on [AWS](https://github.com/NREL/buildstockbatch/wiki/AWS-Workflow-Troubleshooting), and [Locally](https://github.com/NREL/buildstockbatch/wiki/Local-Workflow-Troubleshooting).
 
 ## Running the simulation
-Now that the project definition file is ready, the simulation can be run. The details for how to run the simulation on various platforms is explained in the documentation [here](https://nrel.github.io/buildstockbatch/run_sims.html).
+Now that the project definition file is ready, the simulation can be run. The details for how to run the simulation on various platforms is explained in the documentation [here](https://nrel.github.io/buildstockbatch/run_sims.html). A video following along with the documentation is [here](https://youtu.be/x3AfKUcGYIY).  
 
 ## Accessing the simulation results
-If you have used [AWS configuration](https://nrel.github.io/buildstockbatch/run_sims.html) in the project definition file, after the simulation is completed, the results will be available in Athena.
+If you have used [AWS configuration](https://nrel.github.io/buildstockbatch/run_sims.html) in the project definition file, after the simulation is completed, the results will be available in Athena. If there were errors in postprocessing, this [troubleshooting video](https://youtu.be/3JTnwqxpBnM) may help.  
 
 * TODO: Add how to query the data in Athena using smart_query or typing query in the console. 
 * TODO: Add how to navigate the output data folder structure in various platforms.
