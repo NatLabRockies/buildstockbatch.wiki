@@ -14,6 +14,7 @@ No run is allowed to take more than 240 hours Wall Time. Visit the [HPC website]
 - `n_jobs` is number of Eagle nodes
 - `36` is the number of processor cores in each node
 - MF homes take **much** longer than SF homes. 2 minutes_per_sim is appropriate for SF, 30 minutes_per_sim is appropriate for MF
+    - `TimeOut` errors could be caused by sampling including MF homes that you aren't expecting. Downselecting in your yml file may avoid this.
 
 #### Calculating AU usage:
 A
