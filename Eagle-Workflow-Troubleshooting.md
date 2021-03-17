@@ -10,14 +10,15 @@
 
 No run is allowed to take more than 240 hours Wall Time. Visit the [HPC website](https://www.nrel.gov/hpc/eagle-job-partitions-scheduling.html) for canonical info, such as _max nodes/user_.
 
-- `n_datapoints` is number of buildings left after downselect
+- `n_datapoints` is number of buildings
+    - if `resample: false`, downselect during sampling will reduce this number
+    - if `resample: true`, this is roughly the number of buildings after downselect
 - `n_jobs` is number of Eagle nodes
 - `36` is the number of processor cores in each node
 - MF homes take **much** longer than SF homes. 2 minutes_per_sim is appropriate for SF, 30 minutes_per_sim is appropriate for MF
     - `TimeOut` errors could be caused by sampling including MF homes that you aren't expecting. Downselecting in your yml file may avoid this.
 
 #### Calculating AU usage:
-A
 An upper limit is:
 AUs = 3 * ((n_datapoints * n_upgrades * minutes_per_sim) / cores_per_node + sampling.time + postprocessing.time * (postprocessing.n_workers + 1)) / minutes_per_hour
 
