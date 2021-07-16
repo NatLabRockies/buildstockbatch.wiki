@@ -56,7 +56,7 @@ where `bucket` and `prefix` are what you put in your project config file for the
 Now you can upload results parquet files:
 
 ```bash
-s5cmd /projects/path/to/your_output_directory/results/parquet/ s3://{bucket}/{prefix}/
+s5cmd cp /projects/path/to/your_output_directory/results/parquet/ s3://{bucket}/{prefix}/
 ```
 
 It's good to try first with the `--dry-run` flag to make sure the correct files will land in the correct place. It will also verify your AWS credentials are available and active.
