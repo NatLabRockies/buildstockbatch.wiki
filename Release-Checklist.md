@@ -17,3 +17,5 @@ Do these things when making a new buildstockbatch X.Y release.
   * [ ] Download the new default singularity image.
   * [ ] Build a new environment
   * [ ] Run a test batch
+* [ ] Tag release
+* [ ] Update RTD to include latest release
