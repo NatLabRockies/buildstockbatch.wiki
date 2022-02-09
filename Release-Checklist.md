@@ -17,6 +17,6 @@ Do these things when making a new buildstockbatch X.Y release.
   * [ ] Download the new default singularity image.
   * [ ] Build a new environment
   * [ ] Run a test batch
-* [ ] Tag release
+* [ ] Tag release, make release in GitHub
 * [ ] Update RTD to include latest release
 * [ ] Build environment for release on Eagle
