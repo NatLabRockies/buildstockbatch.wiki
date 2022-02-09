@@ -19,3 +19,4 @@ Do these things when making a new buildstockbatch X.Y release.
   * [ ] Run a test batch
 * [ ] Tag release
 * [ ] Update RTD to include latest release
+* [ ] Build environment for release on Eagle
