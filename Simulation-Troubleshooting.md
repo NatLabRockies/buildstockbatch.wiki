@@ -21,7 +21,9 @@ Note: if the postprocessing has completed, then `*.json.gz`files are no longer a
 In the results_up##.csv file there is a column named `job_id`. If you are looking to debug a particular simulation, find the row for simulation you want and note the job id. That will tell you which archive file your simulation results is in. Inside the `results/simulation_output` directory there are a number of files named `simulations_job#.tar.gz`. Find the one corresponding to the job id you noted. You can also use the following command on eagle to list all rows from results_upxx.csv.gz which have failed simulation:
 
 `zgrep "Fail" results_up00.csv.gz`
+
 The result will look something like this:
+
 `12,48,2022-02-14 04:21:53,2022-02-14 04:21:54,Fail,,,,...`
 `427,13,2022-02-14 04:21:38,2022-02-14 04:21:40,Fail,,,,,,,,,,,,,,`
 `716,12,2022-02-14 04:24:55,2022-02-14 04:24:56,Fail,,,,,,,,,,,,,,`
