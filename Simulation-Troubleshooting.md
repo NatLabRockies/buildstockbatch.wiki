@@ -24,9 +24,7 @@ In the results_up##.csv file there is a column named `job_id`. If you are lookin
 
 The result will look something like this:
 
-_12,48,2022-02-14 04:21:53,2022-02-14 04:21:54,Fail,,,,...  _. 
-_427,13,2022-02-14 04:21:38,2022-02-14 04:21:40,Fail,,,,,,,,,,,,,,  _. 
-_716,12,2022-02-14 04:24:55,2022-02-14 04:24:56,Fail,,,,,,,,,,,,,,_
+`12,48,2022-02-14 04:21:53,2022-02-14 04:21:54,Fail,,,,...`
 
 For the first line, 12 is the building number and 48 is the job id.
 
