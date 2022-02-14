@@ -26,7 +26,7 @@ The result will look something like this:
 
 `12,48,2022-02-14 04:21:53,2022-02-14 04:21:54,Fail,,,,...`
 
-For the first line, 12 is the building number and 48 is the job id.
+Here, 12 is the building number and 48 is the job id.
 
  You can extract the folder for the simulation in question with the following `tar` command:
 
