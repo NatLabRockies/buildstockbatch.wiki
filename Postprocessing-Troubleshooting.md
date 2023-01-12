@@ -31,15 +31,12 @@ Scroll down to **Assets** and right click on the one that is like `s5cmd_X.X.X_L
 Go back to your Eagle terminal. The following commands will download, extract and place the `s5cmd` utility in the correct place. If you have a newer version, you may need to update the commands below to reflect that. (If you could update this wiki page, that would be great too.)
 
 ```bash
-wget https://github.com/peak/s5cmd/releases/download/v1.3.0/s5cmd_1.3.0_Linux-64bit.tar.gz
+wget https://github.com/peak/s5cmd/releases/download/v2.2.0/s5cmd_2.2.0_Linux-64bit.tar.gz
 mkdir -p ~/.local/bin
-tar -C ~/.local/bin/ -xzf s5cmd_1.3.0_Linux-64bit.tar.gz s5cmd
-rm s5cmd_1.3.0_Linux-64bit.tar.gz
+tar -C ~/.local/bin/ -xzf s5cmd_2.2.0_Linux-64bit.tar.gz s5cmd
+rm s5cmd_2.2.0_Linux-64bit.tar.gz
 ```
-If you are using a macOS, you can brew install: 
-```bash
-brew install peak/tap/s5cmd
-```
+
 At this point you should be able to run `s5cmd -h` and get a help message.
 
 ### Launch the `screen` utility
