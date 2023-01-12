@@ -36,7 +36,10 @@ mkdir -p ~/.local/bin
 tar -C ~/.local/bin/ -xzf s5cmd_1.3.0_Linux-64bit.tar.gz s5cmd
 rm s5cmd_1.3.0_Linux-64bit.tar.gz
 ```
-
+If you are using a macOS, you can brew install: 
+```bash
+brew install peak/tap/s5cmd
+```
 At this point you should be able to run `s5cmd -h` and get a help message.
 
 ### Launch the `screen` utility
