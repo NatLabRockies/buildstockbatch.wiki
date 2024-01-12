@@ -13,12 +13,12 @@ Then run the following command to update the measure. A matching version of `ope
 openstudio measure -u measures/ApplyUpgrade
 ```
 
-If you are working on Eagle, OpenStudio will need to be run from Singularity as follows:
+If you are working on Kestrel or Eagle, OpenStudio can be run from Apptainer as follows:
 
 ```bash
-module load singularity
+module load apptainer
 cd ~/resstock # or wherever you cloned the resstock repo
-singularity exec /shared-projects/buildstock/singularity_images/OpenStudio-3.6.1.bb9481519e-Singularity.simg openstudio measure -u measures/ApplyUpgrade
+apptainer exec /kfs2/shared-projects/buildstock/apptainer_images/OpenStudio-3.7.0.d5269793f1-Apptainer.sif openstudio measure -u measures/ApplyUpgrade
 ```
 
-You may need to change the path of the Singularity image above to match the version of OpenStudio you are using.
+You may need to change the path of the Apptainer image above to match the version of OpenStudio you are using. The image may have a `*.sif` or `*.simg` extension. The above instructions are for Kestrel. The path to the apptainer images on Eagle is `/shared-projects/buildstock/singularity_images`.
