@@ -26,7 +26,7 @@ If you get an error about the keys not being valid (usually because we have to c
 
 ![image](https://github.com/NREL/buildstockbatch/assets/5325034/7426b6f6-9a08-4106-a2dd-cca97c864b2c)
 
-![image](https://github.com/NREL/buildstockbatch/assets/5325034/7a18fb6b-9907-427f-bc24-f1b57fec6074)
+![image](https://github.com/NREL/buildstockbatch/assets/5325034/a670e985-cb75-4672-9f39-323cc7c1af78)
 
 Enter the new credentials, and hit "Continue". 
 
