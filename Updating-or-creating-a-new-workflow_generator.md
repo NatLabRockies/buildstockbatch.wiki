@@ -1,14 +1,14 @@
 # Introduction
 
-This is a guide for developer wishing to update or create a new workflow_generator. The workflow_generators are classes that have create_osw function that generate openstudio osw file based on user input in the project yaml file.
+This is a guide for developer wishing to update or create a new workflow_generator. The [WorkflowGenerator](https://github.com/NREL/buildstockbatch/blob/0096d4c96b2c6057d4933a779b4e87063425f8d9/buildstockbatch/workflow_generator/base.py#L19)s are classes that have create_osw function that generate openstudio osw file based on user input in the project yaml file.
 
 ![image](https://github.com/user-attachments/assets/0aedee97-bc97-4c13-9bce-89683ef11df5)
 
 Example use [from here](https://github.com/NREL/resstock/blob/develop/project_national/national_baseline.yml) 
 
-In the example above, `residential_hpxml` version `2024.07.19`is being used. The workflow_generator will be passed the whole yaml file as a dictionary.
+In the example above, `residential_hpxml` version `2024.07.19` workflow_generator is being used to run the simulation.
 
-The directory structure for the workflow_generator looks like this:
+T[he directory structure for the workflow_generator](https://github.com/NREL/buildstockbatch/tree/develop/buildstockbatch/workflow_generator) looks like this:
 
 ```plaintext
 buildstockbatch/
@@ -37,6 +37,8 @@ buildstockbatch/
     │           └── testing_data/
     │               └── stock_snapshot_data
     └── __init__.py  # main_init that imports all versions
+    ├── base.py  # base class
+    └── test_common_workflow_generator.py  # tests for the base class
 ```
 The latest version is always placed in the folder named "latest" and the other version files are placed inside folder named after the version. Make sure to use underscore instead of a period for the folder names - otherwise it will cause problem during import. 
 
@@ -106,6 +108,8 @@ buildstockbatch/
     │   │       └── testing_data/
     │   │           └── stock_snapshot_data
     └── __init__.py  # main_init that imports all versions, including v2024_07_20
+    ├── base.py  # base class
+    └── test_common_workflow_generator.py  # tests for the base class
 ```
 
 
