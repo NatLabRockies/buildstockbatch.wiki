@@ -46,14 +46,12 @@ The latest version is always placed in the folder named "latest" and the other v
 
 ### You must create a new version of the workflow generator if **any** of the following conditions apply:
 
-* There is an update in the underlying stock modelling tool (ResStock or ComStock) that would make old osw files incompatible. In addition, even if old osw files are still compatible, unless the new osw file would look exactly the same for the existing input, a new workflow generator version should be created.
+### You can update the `latest` workflow generator without creating a new version for minor revisions/extension if **all** of the following conditions apply, otherwise create a new version.
 
-* There is a significant refactoring of the workflow generator code beyond a simple fix / feature.
+* The workflow generator will continue to generate exact same osw files for the existing input i.e. existing yaml files. This means, you shouldn't have to rewrite or touch the existing tests to make them pass, or modify existing yamls to run with the new workflow generator.
+* The change is small enough that someone can quickly review the changes and have high degree of confidence on the changes doing the intended behavior. Even if the 1st criteria is met, if the refactoring/changes are large, there is a risk of introducing subtle bugs - hence it's better to create a new version to preserve existing functionality.
+* The features being introduced are not mandatory for any version of the stock modelling tool (ComStock or ResStock). For example, if a new feature being added to ResStock/ComStock requires corresponding new feature in the workflow generator, create a new version of the workflow generator and specify the minimum required workflow_generator version to the new version in the ResStock/ComStock side. This is required even if the new workflow generator is backward compatible so that we can ensure the necessary feature exists in the workflow generator being used. This allows us to throw an error early when one attempts to use the new ResStock/ComStock feature with out-of-date workflow_generator. 
 
-### You can update the `latest` workflow generator without creating a new version if **all** of the following conditions apply:
-
-* The change is small enough that someone can quickly review the changes and have high degree of confidence on the changes doing the intended behavior
-* It will continue to generate exact same osw files for the existing input. This means, you shouldn't have to rewrite or touch the existing tests to make them pass.
 
 ## Process for creating a new version of workflow_generator
 
