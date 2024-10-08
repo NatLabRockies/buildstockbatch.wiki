@@ -44,8 +44,6 @@ The latest version is always placed in the folder named "latest" and the other v
 
 ## Creating a new version vs updating existing version
 
-### You must create a new version of the workflow generator if **any** of the following conditions apply:
-
 ### You can update the `latest` workflow generator without creating a new version for minor revisions/extension if **all** of the following conditions apply, otherwise create a new version.
 
 * The workflow generator will continue to generate exact same osw files for the existing input i.e. existing yaml files. This means, you shouldn't have to rewrite or touch the existing tests to make them pass, or modify existing yamls to run with the new workflow generator.
