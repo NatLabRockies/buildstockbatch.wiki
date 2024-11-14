@@ -14,10 +14,6 @@
   * [ ] Link from TOC in `docs/changelog/index.rst`.
 * [ ] Build docs locally and ensure they render correctly.
 * [ ] Verify integration tests are working on CI
-* [ ] On Eagle
-  * [ ] Download the new default singularity image.
-  * [ ] Build a new environment
-  * [ ] Run a test batch
 * [ ] On Kestrel
   * [ ] Download the new default singularity image.
   * [ ] Build a new environment
@@ -25,5 +21,4 @@
 * [ ] Tag release, make release in GitHub
 * [ ] Update RTD to include latest release
 * [ ] Build environment for release
-   * [ ] Eagle
    * [ ] Kestrel
