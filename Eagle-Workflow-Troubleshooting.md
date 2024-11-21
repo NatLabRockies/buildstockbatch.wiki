@@ -1,4 +1,4 @@
-## Kestrel Workflow Troubleshooting
+## Eagle Workflow Troubleshooting
 
 ### Optimizing YML for simulation time
 
